@@ -1,0 +1,6 @@
+{
+  "name": "WebLocker",
+  "description": "Your Websites. Your Security. Save website URLs and protect access through a password-verified security gateway.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
